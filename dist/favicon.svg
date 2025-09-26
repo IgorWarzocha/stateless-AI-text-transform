@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <style>
+      .light-mode { fill: #1f2937; }
+      .dark-mode { fill: #f9fafb; }
+      @media (prefers-color-scheme: dark) {
+        .light-mode { fill: #f9fafb; }
+        .dark-mode { fill: #1f2937; }
+      }
+    </style>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="45" fill="currentColor" class="light-mode" opacity="0.1"/>
+  
+  <!-- Text transformation arrows -->
+  <path d="M25 35 L35 25 L35 30 L65 30 L65 25 L75 35 L65 45 L65 40 L35 40 L35 45 Z" 
+        fill="currentColor" class="light-mode"/>
+  
+  <!-- Text lines (input) -->
+  <rect x="20" y="55" width="25" height="3" rx="1.5" fill="currentColor" class="light-mode" opacity="0.6"/>
+  <rect x="20" y="62" width="20" height="3" rx="1.5" fill="currentColor" class="light-mode" opacity="0.6"/>
+  <rect x="20" y="69" width="22" height="3" rx="1.5" fill="currentColor" class="light-mode" opacity="0.6"/>
+  
+  <!-- Text lines (output) -->
+  <rect x="55" y="55" width="25" height="3" rx="1.5" fill="currentColor" class="light-mode"/>
+  <rect x="55" y="62" width="20" height="3" rx="1.5" fill="currentColor" class="light-mode"/>
+  <rect x="55" y="69" width="22" height="3" rx="1.5" fill="currentColor" class="light-mode"/>
+  
+  <!-- AI spark -->
+  <circle cx="50" cy="35" r="3" fill="#3b82f6"/>
+  <path d="M50 28 L52 32 L50 30 L48 32 Z" fill="#3b82f6"/>
+  <path d="M50 42 L52 38 L50 40 L48 38 Z" fill="#3b82f6"/>
+  <path d="M43 35 L47 37 L45 35 L47 33 Z" fill="#3b82f6"/>
+  <path d="M57 35 L53 37 L55 35 L53 33 Z" fill="#3b82f6"/>
+</svg>
